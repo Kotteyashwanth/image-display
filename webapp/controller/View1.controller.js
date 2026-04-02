@@ -15,7 +15,7 @@ sap.ui.define([
 
         onShowData: function () {
 
-            // Load invoice data
+            // Load invoice data.
             var oInvoiceModel = new JSONModel();
             oInvoiceModel.loadData(sap.ui.require.toUrl("project2/model/invoice.json"));
 
