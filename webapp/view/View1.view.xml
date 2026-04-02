@@ -1,0 +1,126 @@
+<mvc:View
+    controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+
+   <Page
+    showNavButton="true"
+    navButtonPress="onNavBack">
+
+        <!-- HEADER -->
+        <customHeader>
+            <Bar>
+                <contentMiddle>
+                    <Title text="Marriage Registration Form" textAlign="Center" width="100%" />
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+
+        <!-- CONTENT -->
+        <content>
+
+    <!-- ✅ MAIN CONTENT -->
+    <VBox id="mainBox" class="sapUiMediumMargin">
+
+        <!-- FORM -->
+        <f:SimpleForm editable="true" layout="ResponsiveGridLayout">
+
+            <Label text="Bride Name" />
+            <Input value="{/marriage/brideName}" />
+
+            <Label text="Groom Name" />
+            <Input value="{/marriage/groomName}" />
+
+            <Label text="Date of Marriage" />
+            <DatePicker 
+                value="{/marriage/dateOfMarriage}"
+                valueFormat="yyyy-MM-dd"
+                displayFormat="dd-MM-yyyy"/>
+
+            <Label text="Address" />
+            <Input value="{/marriage/address}" />
+
+        </f:SimpleForm>
+
+        <!-- BUTTON -->
+       <VBox
+    alignItems="Center"
+    class="sapUiMediumMarginTop">
+
+    <Button 
+        id="showBtn"
+        text="Show Marriage Data" 
+        press="onShowData"
+        type="Emphasized"/>
+
+</VBox>
+
+        <!-- TABLE -->
+        <Table 
+            id="invoiceTable"
+            visible="false"
+            items="{invoice>/invoices}"
+            class="sapUiMediumMarginTop">
+
+            <columns>
+                <Column><Text text="Invoice ID"/></Column>
+                <Column><Text text="Bride"/></Column>
+                <Column><Text text="Service"/></Column>
+                <Column><Text text="Amount"/></Column>
+                <Column><Text text="Status"/></Column>
+            </columns>
+
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{invoice>invoiceId}"/>
+                        <Text text="{invoice>brideName}"/>
+                        <Text text="{invoice>service}"/>
+                        <Text text="{invoice>amount}"/>
+                        <Text text="{invoice>status}"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+
+        </Table>
+
+    </VBox>
+
+
+    <!-- ✅ IMAGE CONTAINER -->
+   <!-- IMAGE CONTAINER -->
+<VBox
+    id="imageBox"
+    visible="false"
+    alignItems="Center"
+    justifyContent="Center"
+    class="sapUiMediumMargin">
+
+    <Image
+        id="myImage"
+        width="600px"
+        height="400px"
+        class="sapUiMediumMarginBottom"/>
+
+    <!-- ✅ BACK BUTTON -->
+    <Button
+        text="⬅ Previous page"
+        press="onPreviouspage"
+        type="Emphasized"/>
+
+</VBox>
+
+</content>
+
+        <!-- FOOTER -->
+        <footer>
+            <Toolbar>
+                <ToolbarSpacer />
+                <Button text="Submit" press="onSubmit" type="Emphasized"/>
+                <Button text="Cancel" press="onCancel" type="Reject"/>
+            </Toolbar>
+        </footer>
+
+    </Page>
+</mvc:View>

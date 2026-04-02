@@ -1,0 +1,20 @@
+/* Custom Image Styling */
+.myColoredImage {
+    width: 300px;                  /* set a fixed width */
+    height: auto;                  /* maintain aspect ratio */
+    padding: 15px;                 /* space inside the border */
+    margin: 20px auto;             /* space outside the image, center horizontally */
+    border: 3px solid rgb(255, 8, 0);  /* border around image */
+    border-radius: 15px;           /* rounded corners */
+    background-color: #ffeae0;     /* light green background inside padding */
+    transition: all 0.5s ease;     /* smooth transition for hover */
+}
+
+/* Hover Effect */
+.myColoredImage:hover {
+    filter:brightness(108%) contrast(112%) saturate(115%);
+    transform: scale(1.05);        /* subtle zoom */
+    padding: 20px;                 /* increase padding on hover */
+    margin: 15px auto;             /* adjust margin on hover */
+    border-color: orange;           /* change border color on hover */
+}

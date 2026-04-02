@@ -1,0 +1,169 @@
+{
+  "invoices": [
+    {
+      "invoiceId": "INV001",
+      "brideName": "Rashmika",
+      "groomName": "Vijay Devarakonda",
+      "service": "Bridal Makeup Package",
+      "amount": 150000,
+      "currency": "INR",
+      "date": "2026-02-26",
+      "status": "Paid",
+      "location": "udaipur"
+    },
+    {
+      "invoiceId": "INV002",
+      "brideName": "Samantha",
+      "groomName": "Naga Chaitanya",
+      "service": "Wedding Photography",
+      "amount": 50000,
+      "currency": "INR",
+      "date": "2026-03-10",
+      "status": "Pending",
+      "location": "Chennai"
+    },
+    {
+      "invoiceId": "INV003",
+      "brideName": "Kajal Aggarwal",
+      "groomName": "Gautam Kitchlu",
+      "service": "Wedding Decoration",
+      "amount": 75000,
+      "currency": "INR",
+      "date": "2026-01-15",
+      "status": "Paid",
+      "location": "Mumbai"
+    },
+    {
+      "invoiceId": "INV004",
+      "brideName": "Alia Bhatt",
+      "groomName": "Ranbir Kapoor",
+      "service": "Catering Service",
+      "amount": 120000,
+      "currency": "INR",
+      "date": "2026-04-05",
+      "status": "Pending",
+      "location": "Delhi"
+    },
+    {
+      "invoiceId": "INV005",
+      "brideName": "Deepika Padukone",
+      "groomName": "Ranveer Singh",
+      "service": "Venue Booking",
+      "amount": 200000,
+      "currency": "INR",
+      "date": "2026-05-18",
+      "status": "Paid",
+      "location": "Bangalore"
+    },
+    {
+      "invoiceId": "INV006",
+      "brideName": "Anushka Sharma",
+      "groomName": "Virat Kohli",
+      "service": "Luxury Makeup Package",
+      "amount": 18000,
+      "currency": "INR",
+      "date": "2026-06-12",
+      "status": "Paid",
+      "location": "Delhi"
+    },
+    {
+      "invoiceId": "INV007",
+      "brideName": "Kiara Advani",
+      "groomName": "Sidharth Malhotra",
+      "service": "Wedding Photography",
+      "amount": 65000,
+      "currency": "INR",
+      "date": "2026-07-01",
+      "status": "Pending",
+      "location": "Mumbai"
+    },
+    {
+      "invoiceId": "INV008",
+      "brideName": "Tamannaah",
+      "groomName": "Vijay Varma",
+      "service": "Stage Decoration",
+      "amount": 85000,
+      "currency": "INR",
+      "date": "2026-03-22",
+      "status": "Paid",
+      "location": "Hyderabad"
+    },
+    {
+      "invoiceId": "INV009",
+      "brideName": "Pooja Hegde",
+      "groomName": "Rohan Mehra",
+      "service": "Catering Service",
+      "amount": 110000,
+      "currency": "INR",
+      "date": "2026-08-10",
+      "status": "Pending",
+      "location": "Goa"
+    },
+    {
+      "invoiceId": "INV010",
+      "brideName": "Nayanthara",
+      "groomName": "Vignesh Shivan",
+      "service": "Venue Booking",
+      "amount": 250000,
+      "currency": "INR",
+      "date": "2026-09-05",
+      "status": "Paid",
+      "location": "Chennai"
+    },
+    {
+      "invoiceId": "INV011",
+      "brideName": "Rakul Preet Singh",
+      "groomName": "Jackky Bhagnani",
+      "service": "Wedding Planning",
+      "amount": 95000,
+      "currency": "INR",
+      "date": "2026-04-25",
+      "status": "Pending",
+      "location": "Mumbai"
+    },
+    {
+      "invoiceId": "INV012",
+      "brideName": "Shraddha Kapoor",
+      "groomName": "Aditya Roy Kapur",
+      "service": "Photography + Videography",
+      "amount": 70000,
+      "currency": "INR",
+      "date": "2026-02-28",
+      "status": "Paid",
+      "location": "Pune"
+    },
+    {
+      "invoiceId": "INV013",
+      "brideName": "Hansika Motwani",
+      "groomName": "Sohael Khaturiya",
+      "service": "Makeup & Styling",
+      "amount": 22000,
+      "currency": "INR",
+      "date": "2026-06-30",
+      "status": "Paid",
+      "location": "Jaipur"
+    },
+    {
+      "invoiceId": "INV014",
+      "brideName": "Trisha Krishnan",
+      "groomName": "Varun Manian",
+      "service": "Decoration & Lighting",
+      "amount": 80000,
+      "currency": "INR",
+      "date": "2026-07-18",
+      "status": "Pending",
+      "location": "Chennai"
+    },
+    {
+      "invoiceId": "INV015",
+      "brideName": "Ileana D'Cruz",
+      "groomName": "Michael Dolan",
+      "service": "Destination Wedding Package",
+      "amount": 300000,
+      "currency": "INR",
+      "date": "2026-10-12",
+      "status": "Paid",
+      "location": "Maldives"
+    }
+  ]
+}
