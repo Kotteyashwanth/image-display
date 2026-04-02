@@ -21,7 +21,7 @@ sap.ui.define([
 
             this.getView().setModel(oInvoiceModel, "invoice");
 
-            // Show table
+            // Show table.
             this.byId("invoiceTable").setVisible(true);
         },
 
